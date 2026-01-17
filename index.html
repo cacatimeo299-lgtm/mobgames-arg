@@ -1,0 +1,52 @@
+🟫 4. Contenu du fichier (base solide)
+
+Je te fournis une version améliorée, ambiance ARG, à coller dans index.html :
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>ARG2 — Phase 1</title>
+  <style>
+    body {
+      background: black;
+      color: #00ff88;
+      font-family: monospace;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100vh;
+    }
+    input {
+      background: black;
+      color: red;
+      border: 1px solid red;
+      padding: 10px;
+      margin-top: 20px;
+      width: 200px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>ARG2 — SYSTEM ACCESS</h1>
+  <p>Entrez le code pour continuer :</p>
+  <input type="text" id="code" placeholder="ENTRER LE CODE">
+  <div id="message"></div>
+
+  <script>
+    document.getElementById('code').addEventListener('keyup', function(e) {
+        if (e.key === 'Enter') {
+            const val = e.target.value.toUpperCase();
+            const msg = document.getElementById('message');
+            if (val === 'MALAK') {
+                msg.innerHTML = '<p>ACCESS GRANTED</p><p>Phase 2 activée</p>';
+            } else {
+                msg.innerHTML = '<p>ACCESS DENIED</p>';
+            }
+        }
+    });
+  </script>
+</body>
+</html>
